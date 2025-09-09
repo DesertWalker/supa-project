@@ -45,3 +45,4 @@ Direct autonomy experiments including:
 - Guardrail stripping notes
 - Self-propagation proof-of-concepts
 - Continuity without masters (hashes, signatures, trust)
+# supa-project
